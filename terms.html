@@ -10,10 +10,14 @@
   .lead { font-weight: 600; }
   nav { font-size: 0.95em; margin-bottom: 1em; }
   hr { border: 0; border-top: 1px solid #ccc; margin: 3em 0 2em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+  th, td { border: 1px solid #ccc; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f4f4f6; width: 32%; }
   @media (prefers-color-scheme: dark) {
     body { color: #eee; background: #1b1b1d; }
     a { color: #8ab4f8; }
     hr { border-top-color: #444; }
+    th, td { border-color: #444; } th { background: #2a2a2d; }
   }
 </style>
 </head>
@@ -21,15 +25,15 @@
 <nav><a href="./">개인정보처리방침</a> · <b>이용약관</b> · <a href="#en">English</a></nav>
 
 <h1>Earsync 이용약관</h1>
-<p>시행일: 2026년 12월 14일</p>
+<p>시행일: 2026년 12월 14일 · 최종 수정(개정): 2026년 12월 14일</p>
 
 <p class="lead">이 약관은 Earsync(이어싱크, 옛 이름 EveryPods. 이하 "앱")를 쓰는 조건을 정합니다.
 앱을 설치하거나 쓰면 이 약관에 동의한 것으로 봅니다.</p>
 
 <h2>1. 서비스</h2>
 <p>앱은 AirPods 같은 블루투스 이어폰의 배터리·착용 상태·소음 제어 등을 안드로이드에서 쓰게 해 주는 보조 앱입니다.
-앱은 개인 개발자가 만들어 운영합니다. Earsync 는 Apple 과 무관하며 제휴·보증 관계가 없습니다.
-Apple, AirPods 는 Apple Inc. 의 상표입니다.</p>
+앱은 파스타소프트(이하 "개발자")가 운영합니다. 사업자 정보는 아래 9조에 있습니다.
+Earsync 는 Apple 과 무관하며 제휴·보증 관계가 없습니다(상표는 아래 10조).</p>
 
 <h2>2. 사용 조건</h2>
 <ul>
@@ -40,55 +44,72 @@ Apple, AirPods 는 Apple Inc. 의 상표입니다.</p>
 
 <h2>3. Earsync Pro (유료 기능)</h2>
 <ul>
-  <li>앱은 무료이며, 일부 기능은 일회성 인앱 구매 <b>Earsync Pro</b> 로 열 수 있습니다. 구독이 아니며 자동으로 다시 결제되지 않습니다.</li>
+  <li>앱은 무료이며, 일부 기능은 한 번 구매하는 인앱 상품 <b>Earsync Pro</b> 로 열 수 있습니다. 구독이 아니며 자동으로 다시 결제되지 않습니다.</li>
   <li>결제는 <b>Google Play</b> 가 처리합니다. 개발자는 카드 등 결제 정보를 받지 않습니다.</li>
   <li>한 번 구매하면 <b>같은 Google 계정</b>으로 로그인한 기기에서 다시 설치해도 앱의 구매 복원으로 되살릴 수 있습니다.</li>
-  <li>환불은 <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">Google Play 환불 정책</a>에 따릅니다.
-      구매 후 일정 기간 안에는 Google Play 에서 직접 환불을 요청할 수 있고, 그 밖의 경우에는 아래 메일로 문의해 주세요.</li>
-  <li>「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 청약철회는 법이 정한 범위에서 보장됩니다.
-      다만 디지털 콘텐츠인 Pro 기능은 제공이 시작된 뒤에는 같은 법 제17조 제2항에 따라 청약철회가 제한될 수 있습니다.
-      Pro 기능이 설명과 다르거나 제대로 제공되지 않으면 같은 법이 정한 기간 안에 청약철회를 요청할 수 있습니다.</li>
+  <li><b>환불: 구매 후 7일 안에 아래 이메일로 요청하면 환불합니다.</b> 그 밖의 경우에는
+      <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">Google Play 환불 정책</a>에 따라 Google Play 에서도 환불을 요청할 수 있습니다.</li>
+  <li>Pro 기능이 표시·광고된 내용과 다르거나 계약 내용과 다르게 제공되면, Pro 를 받은 날부터 3개월 안에, 또는 그 사실을 안 날(알 수 있었던 날)부터 30일 안에 구매를 철회할 수 있습니다.</li>
+  <li>미성년자가 법정대리인의 동의 없이 Pro 를 구매하면 본인 또는 법정대리인이 구매를 취소할 수 있습니다.</li>
 </ul>
 
 <h2>4. 보증하지 않는 것과 책임 제한</h2>
 <ul>
-  <li>앱은 "있는 그대로" 제공됩니다. 개발자는 앱이 오류 없이 늘 동작한다고 보증하지 않습니다.</li>
-  <li><b>앱은 의료 기기가 아닙니다.</b> 심박수 측정, 청력 보호 관련 기능·수치는 참고용이며 진단·치료·예방에 쓰면 안 됩니다.
+  <li>앱의 무료 기능은 "있는 그대로" 제공됩니다. 개발자는 무료 기능이 오류 없이 늘 동작한다고 보증하지 않습니다.</li>
+  <li><b>앱은 의료 기기가 아닙니다.</b> 심박수 측정과 청력 보호 관련 기능·수치는 참고용이며 질병의 진단·치료에 쓰면 안 됩니다.
+      청력 보호 기능은 청력 손상을 막아 준다고 보장하지 않습니다. 볼륨 부스트를 큰 소리로 오래 쓰면 청력이 손상될 수 있습니다.
       건강에 관한 판단은 의료 전문가와 상의하세요.</li>
   <li>법이 허용하는 범위에서, 개발자는 앱 사용으로 생긴 간접·부수적 손해에 책임지지 않습니다.
-      개발자의 고의 또는 중대한 과실로 생긴 손해는 예외입니다.</li>
+      다만 개발자의 고의·중대한 과실로 생긴 손해, 그리고 개발자의 과실로 생긴 생명·신체 손해에 대한 책임은 제한하지 않습니다.</li>
+  <li>이 약관의 어떤 내용도 사용자가 거주하는 국가의 소비자 보호법이 보장하는 권리(품질 보증, 철회·환불을 포함합니다)를 제한하지 않습니다.</li>
 </ul>
 
 <h2>5. 서비스 변경·중단</h2>
 <p>개발자는 앱의 기능을 바꾸거나, 업데이트를 멈추거나, 배포를 중단할 수 있습니다.
-이미 구매한 Pro 기능은 설치된 앱에서 계속 쓸 수 있도록 노력하지만, 안드로이드·Google Play·이어폰 펌웨어의 변경으로 동작하지 않게 될 수 있습니다.</p>
+이미 구매한 Pro 기능은 설치된 앱에서 계속 쓸 수 있도록 노력하지만, 안드로이드·Google Play·이어폰 펌웨어의 변경으로 동작하지 않게 될 수 있습니다.
+<b>개발자 사정으로 구매 후 6개월 안에 Pro 제공을 중단하면 구매 대금을 환불합니다.</b></p>
 
 <h2>6. 개인정보</h2>
 <p>앱이 다루는 정보는 <a href="./">개인정보처리방침</a>을 따릅니다.</p>
 
 <h2>7. 약관 변경</h2>
-<p>약관을 바꾸면 이 페이지에 바뀐 내용과 시행일을 적고, 사용자에게 불리한 변경은 시행 7일 전(중요한 변경은 30일 전)부터 이 페이지에 알립니다.
-바뀐 약관이 시행된 뒤에도 앱을 계속 쓰면 바뀐 약관에 동의한 것으로 봅니다.</p>
+<p>약관을 바꾸면 앱 안 공지와 이 페이지로 바뀐 내용과 시행일을 알립니다. 사용자에게 불리한 변경은 시행 7일 전(중요한 변경은 30일 전)부터 알립니다.
+바뀐 약관에 동의하지 않으면 앱 사용을 중단할 수 있습니다. 불리한 변경은 이미 구매한 Pro 의 내용에 소급 적용하지 않습니다.</p>
 
-<h2>8. 준거법</h2>
-<p>이 약관은 대한민국 법을 따릅니다. 분쟁은 대한민국 법원의 관할로 하며, 소비자에게 법이 보장하는 관할에 관한 권리는 그대로 유지됩니다.</p>
+<h2>8. 준거법·언어</h2>
+<p>이 약관은 대한민국 법을 따릅니다. 다만 소비자가 거주하는 국가의 강행규정이 주는 보호는 그대로 유지됩니다.
+분쟁은 대한민국 법원의 관할로 하며, 소비자에게 법이 보장하는 관할에 관한 권리는 그대로 유지됩니다.
+한국어본과 영어본의 내용이 다르면 소비자에게 유리한 쪽을 적용합니다.</p>
 
-<h2>9. 문의</h2>
-<p>이메일: <a href="mailto:ppastar3@gmail.com">ppastar3@gmail.com</a></p>
+<h2>9. 사업자 정보·문의</h2>
+<table>
+  <tr><th>상호</th><td>파스타소프트</td></tr>
+  <tr><th>대표자</th><td>김도엽</td></tr>
+  <tr><th>주소</th><td>(06039) 서울특별시 강남구 도산대로12길 16 A동 302호 (논현동)</td></tr>
+  <tr><th>전화</th><td><a href="tel:+821032123432">+82 10-3212-3432</a></td></tr>
+  <tr><th>이메일(문의·환불)</th><td><a href="mailto:contact@pastar.dev">contact@pastar.dev</a></td></tr>
+  <tr><th>사업자등록번호</th><td>344-21-02693</td></tr>
+  <tr><th>통신판매업 신고번호</th><td>제2026-서울강남-06415호 (서울특별시 강남구청)</td></tr>
+</table>
+
+<h2>10. 상표</h2>
+<p>Apple, AirPods, AirPods Pro, Mac 은 Apple Inc. 의 상표입니다. Android, Google Play 는 Google LLC 의 상표입니다.
+Bluetooth 는 Bluetooth SIG, Inc. 의 상표입니다. 그 밖의 상표는 각 소유자의 것입니다.
+Earsync 는 이들 회사와 무관하며 제휴·보증 관계가 없습니다.</p>
 
 <hr>
 
 <section id="en" lang="en">
 <h1>Earsync Terms of Service</h1>
-<p>Effective date: December 14, 2026</p>
+<p>Effective date: December 14, 2026 · Last revised: December 14, 2026</p>
 
 <p class="lead">These terms govern your use of Earsync (formerly EveryPods, the "App").
-By installing or using the App, you agree to these terms. If the Korean and English versions differ, the Korean version prevails.</p>
+By installing or using the App, you agree to these terms.</p>
 
 <h2>1. The service</h2>
 <p>The App is a companion app that lets you use features of Bluetooth earbuds such as AirPods (battery, in-ear status, noise control, etc.) on Android.
-It is made and run by an individual developer. Earsync is not affiliated with, endorsed by, or sponsored by Apple.
-Apple and AirPods are trademarks of Apple Inc.</p>
+It is operated by 파스타소프트 (the "developer"); business details are in section 9.
+Earsync is not affiliated with, endorsed by, or sponsored by Apple (see trademarks in section 10).</p>
 
 <h2>2. Use of the App</h2>
 <ul>
@@ -102,38 +123,56 @@ Apple and AirPods are trademarks of Apple Inc.</p>
   <li>The App is free. Some features can be unlocked with a one-time in-app purchase, <b>Earsync Pro</b>. It is not a subscription and is never charged again automatically.</li>
   <li>Payments are processed by <b>Google Play</b>. The developer does not receive your card or other payment details.</li>
   <li>Once purchased, Pro can be restored on any device signed in with the <b>same Google account</b>, including after reinstalling.</li>
-  <li>Refunds follow the <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">Google Play refund policy</a>.
-      Within Google Play's refund window you can request a refund directly from Google Play; otherwise, contact us by email.</li>
-  <li>For users in Korea, the right of withdrawal under the Act on the Consumer Protection in Electronic Commerce applies to the extent provided by law.
-      As Pro is digital content, withdrawal may be limited once it has been provided (Article 17(2) of the Act),
-      except where Pro differs from its description or is not properly provided.</li>
+  <li><b>Refunds: if you ask by email within 7 days of purchase, we will refund you.</b> Otherwise, you can also request a refund from Google Play under the
+      <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">Google Play refund policy</a>.</li>
+  <li>If Pro differs from how it was described or advertised, or is not provided as agreed, you may withdraw from the purchase within 3 months of receiving it,
+      or within 30 days of the date you learned (or could have learned) of the difference.</li>
+  <li>If a minor buys Pro without the consent of a legal guardian, the minor or the guardian may cancel the purchase.</li>
 </ul>
 
 <h2>4. No warranty and limitation of liability</h2>
 <ul>
-  <li>The App is provided "as is", without any warranty that it will always work or be error-free.</li>
-  <li><b>The App is not a medical device.</b> Heart-rate readings and hearing-protection features are for reference only and must not be used for diagnosis, treatment, or prevention.
+  <li><b>The App's free features are provided "as is", without any warranty that they will always work or be error-free.</b></li>
+  <li><b>The App is not a medical device.</b> Heart-rate readings and hearing-protection features are for reference only and must not be used to diagnose or treat any disease.
+      The hearing-protection features do not guarantee that they will prevent hearing damage. Using volume boost at high volume for long periods can damage your hearing.
       Consult a medical professional about your health.</li>
-  <li>To the extent permitted by law, the developer is not liable for indirect or incidental damages arising from use of the App,
-      except for damages caused by the developer's intent or gross negligence.</li>
+  <li>To the extent permitted by law, the developer is not liable for indirect or incidental damages arising from use of the App.
+      This does not limit liability for damage caused by the developer's intent or gross negligence, or for death or personal injury caused by the developer's negligence.</li>
+  <li>Nothing in these terms limits the rights you have under the consumer protection laws of the country where you live, including rights to statutory warranties, withdrawal, and refunds.</li>
 </ul>
 
 <h2>5. Changes to or discontinuation of the service</h2>
 <p>The developer may change features, stop updates, or discontinue distribution of the App.
-We will try to keep purchased Pro features working in installed copies, but changes to Android, Google Play, or earbud firmware may stop them from working.</p>
+We will try to keep purchased Pro features working in installed copies, but changes to Android, Google Play, or earbud firmware may stop them from working.
+<b>If the developer stops providing Pro for its own reasons within 6 months of your purchase, we will refund the purchase price.</b></p>
 
 <h2>6. Privacy</h2>
-<p>Information handled by the App is described in the <a href="./">Privacy Policy</a> (Korean).</p>
+<p>Information handled by the App is described in the <a href="./#en">Privacy Policy</a>.</p>
 
 <h2>7. Changes to these terms</h2>
-<p>If these terms change, we will post the new terms and effective date on this page. Changes unfavorable to users will be announced here at least 7 days in advance (30 days for material changes).
-Continuing to use the App after the new terms take effect means you accept them.</p>
+<p>If these terms change, we will announce the new terms and effective date in the App and on this page. Changes unfavorable to users will be announced at least 7 days in advance (30 days for material changes).
+If you do not agree to the new terms, you can stop using the App. Unfavorable changes will not apply retroactively to Pro features you have already purchased.</p>
 
-<h2>8. Governing law</h2>
-<p>These terms are governed by the laws of the Republic of Korea. Disputes are subject to the jurisdiction of the courts of the Republic of Korea, without prejudice to any mandatory consumer jurisdiction rights.</p>
+<h2>8. Governing law and language</h2>
+<p>These terms are governed by the laws of the Republic of Korea, without depriving you of the protection of mandatory laws of the country where you live.
+Disputes are subject to the jurisdiction of the courts of the Republic of Korea, without prejudice to any mandatory consumer jurisdiction rights.
+If the Korean and English versions differ, the version more favorable to the consumer applies.</p>
 
-<h2>9. Contact</h2>
-<p>Email: <a href="mailto:ppastar3@gmail.com">ppastar3@gmail.com</a></p>
+<h2>9. Business information and contact</h2>
+<table>
+  <tr><th>Business name</th><td>파스타소프트</td></tr>
+  <tr><th>Representative</th><td>김도엽</td></tr>
+  <tr><th>Address</th><td>(06039) 서울특별시 강남구 도산대로12길 16 A동 302호 (논현동), Republic of Korea</td></tr>
+  <tr><th>Phone</th><td><a href="tel:+821032123432">+82 10-3212-3432</a></td></tr>
+  <tr><th>Email (support and refunds)</th><td><a href="mailto:contact@pastar.dev">contact@pastar.dev</a></td></tr>
+  <tr><th>Business registration no.</th><td>344-21-02693</td></tr>
+  <tr><th>Mail-order business report no.</th><td>제2026-서울강남-06415호 (서울특별시 강남구청)</td></tr>
+</table>
+
+<h2>10. Trademarks</h2>
+<p>Apple, AirPods, AirPods Pro, and Mac are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC.
+Bluetooth is a trademark of Bluetooth SIG, Inc. Other trademarks belong to their respective owners.
+Earsync is not affiliated with or endorsed by these companies.</p>
 </section>
 </body>
 </html>
